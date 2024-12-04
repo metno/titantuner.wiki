@@ -1,4 +1,7 @@
 * [[Quick Start|https://github.com/metno/titantuner/blob/master/README.md]]
 * [[Available tests|available_tests]]
-* [[Examples of combined tests|examples]]
+* [[Examples of tests|examples]]
+    - [[Example of tests for temperature|examples_temperature]]
+    - [[Example of tests for precipitation|examples_precipitation]]
 * [[Assessing the Effectiveness of Quality Control|https://github.com/metno/titanlib/wiki/Recommended-parameters-settings]]
+* [[Set your own colors|colors]]
