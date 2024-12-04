@@ -4,4 +4,5 @@
     - [[Examples for temperature|examples_temperature]]
     - [[Examples for precipitation|examples_precipitation]]
 * [[Assessing the Effectiveness of Quality Control|https://github.com/metno/titanlib/wiki/Advice-on-Parameter-Settings]]
+* [[Needs data? Use Frost!|titantuner_and_frost]]
 * [[Set your own colors|colors]]
