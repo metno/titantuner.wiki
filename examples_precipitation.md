@@ -4,9 +4,9 @@ A typical workflow for the quality control of precipitation might be: first appl
 ![](extras/pictures/demo_combine/demo_combine_precipitation.png)
 
 
-### Exploring the Effects of Parameter and Test Variation
+### Exploring Parameters and Tests
 
-When using "Apply test (no combination / first test)" twice with different tests or different parameters, it is possible to visually compare the results.
+When using "Apply test (no combination / first test)" twice with different tests or different parameters, it is possible to visually compare the results. The observations that get a different flag from the previous test get an orange circle. Also flagging statistics are indicated in the menu (Stations: total | removed | new flagged | new unflag).
 
 #### Comparing SCT Dual and Buddy Event
 
@@ -30,7 +30,6 @@ When suspecting large errors in the dataset it can be beneficial to run a buddy 
 * Which additional data or additional weather information would you need to determine if they are "good" or "bad" observations?
 * Add fake precipitation data and rerun the tests!
 
-It might feel difficult to quality control precipitation data due to their non Gaussian characteristics. But we hope that these guidelines on how to [assess the benefits of the quality control](https://github.com/metno/titanlib/wiki/Recommended-parameters-settings) will help.
 ![](extras/pictures/flag_game.png)
 
 
