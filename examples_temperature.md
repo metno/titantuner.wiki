@@ -5,7 +5,7 @@ A typical workflow for the quality control of temperature might be: first flaggi
 ![](extras/pictures/demo_combine/demo_combine_temperature.png)
 
 
-### Exploring the Effects of Parameter Variation
+### Exploring Parameters and Tests
 
 When using "Apply test (no combination / first test)" with different tests or different parameters, it is possible to visually compare the results. Here is an example, where we see the effect of changing T2pos and T2neg (named pos and neg arguments in Titanlib) for the [SCT test.](https://github.com/metno/titanlib/wiki/Spatial-consistency-test) When using stations that are not shielded it is likely that they will indicate warmer temperature when exposed in the sun. Thus one can wish a different criteria according to if the temperature deviate positively or negatively from the statistical values.
 ![](extras/pictures/compare/sct_TnegTpos_compar.png)

@@ -17,4 +17,4 @@ Here is an example of using "pass if pass this test or previous, reject others":
 
 ### [Example of tests for precipitation](examples_precipitation)
 
-It might feel difficult to quality control observation, especially if they have non Gaussian characteristics, like precipitation. But we hope that these guidelines on how to [assess the benefits of quality control](https://github.com/metno/titanlib/wiki/Recommended-parameters-settings) and the [open discussion about settings](https://github.com/metno/titanlib/discussions/categories/titanlib-settings) will help.
+It might feel difficult to quality control observation, especially if they have non Gaussian characteristics, like precipitation. But we hope that these guidelines on how to [assess the benefits of quality control](https://github.com/metno/titanlib/wiki/Advice-on-Parameter-Settings) and the [open discussion about settings](https://github.com/metno/titanlib/discussions/categories/titanlib-settings) will help.

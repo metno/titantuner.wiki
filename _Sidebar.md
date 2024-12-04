@@ -3,5 +3,5 @@
 * [[Examples of tests|examples]]
     - [[Example of tests for temperature|examples_temperature]]
     - [[Example of tests for precipitation|examples_precipitation]]
-* [[Assessing the Effectiveness of Quality Control|https://github.com/metno/titanlib/wiki/Recommended-parameters-settings]]
+* [[Assessing the Effectiveness of Quality Control|https://github.com/metno/titanlib/wiki/Advice-on-Parameter-Settings]]
 * [[Set your own colors|colors]]
