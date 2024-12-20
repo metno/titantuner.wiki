@@ -17,10 +17,11 @@ When using "Apply test (no combination / first test)" twice with different tests
 The precipitation distribution can be more normalized by applying a Box-Cox transformation (with special treatment of the 0 values). This reduces the risk of erroneously removing small-scale intense precipitation. The Box-Cox power can be chosen in the interface (a value around 0.5 is advised).
 Clicking the [BoxCoxObs] button before running the test will also display the transformed Box-Cox values below the original observation values.
 ![](extras/pictures/compare/box_cox.png)
-Note: the label for the Box-Cox power slider was changed, as this slider can now be used both to setup the Box-Cox power or the started Box-Cox power (see below)
+Note: the label for the Box-Cox power slider was changed, as this slider can now be used both to setup the Box-Cox power or the started Box-Cox power (see below).
 
 #### NEW! Started Box-Cox Transformation
 A variant of the Box-Cox transformation is proposed, called "started Box-Cox" transformation. Values smaller than the scaling value are scaled linearly, and values larger than the scaling value are transformed with a scaled box-cox transformation (definition described [here](https://github.com/metno/titantuner/issues/6)). To use a "started Box-Cox" transformation instead of a Box-Cox transformation, one has to set a scaling that is not 0, and choose a power value that is above or equal to 0. For instance power 0.5 and scaling 1. Just like with the Box-Cox transformation, the transformed values by the "started Box-Cox" can be visualized by clicking the [BoxCoxObs] button before running the test.
+
 ![](extras/pictures/started_box_cox.png)
 
 #### Buddy Iterations
